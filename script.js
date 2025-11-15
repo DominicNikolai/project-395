@@ -2,8 +2,8 @@ window.addEventListener('load', function () {
   const initSpeed = 1;
   const rMin = 1;
   const rMax = 10;
-  let canv, ctx; // canvas and context : global variables (I know :( )
-  let maxx, maxy; // canvas sizes (in pixels)
+  let canv, ctx; 
+  let maxx, maxy;
   let particles;
   let click;
   let initDir;
