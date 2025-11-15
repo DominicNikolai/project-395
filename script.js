@@ -12,8 +12,6 @@ window.addEventListener('load', function () {
   let org = { x: 0, y: 0 };
   let mouseMoved = false;
   let hue;
-  // shortcuts for Math.…
-
   const mrandom = Math.random;
   const mfloor = Math.floor;
   const mround = Math.round;
@@ -21,7 +19,6 @@ window.addEventListener('load', function () {
   const mabs = Math.abs;
   const mmin = Math.min;
   const mmax = Math.max;
-
   const mPI = Math.PI;
   const mPIS2 = Math.PI / 2;
   const m2PI = Math.PI * 2;
