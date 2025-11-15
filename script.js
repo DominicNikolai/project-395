@@ -1,8 +1,3 @@
-'use strict';
-
-/* inspired by the ideas given by Louis Hoebregts in his pen :
-https://codepen.io/Mamboleoo/full/XWJPxpZ */
-
 window.addEventListener('load', function () {
   const initSpeed = 1;
   const rMin = 1;
