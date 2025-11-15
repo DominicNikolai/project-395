@@ -25,10 +25,8 @@ window.addEventListener('load', function () {
   const msin = Math.sin;
   const mcos = Math.cos;
   const matan2 = Math.atan2;
-
   const mhypot = Math.hypot;
   const msqrt = Math.sqrt;
-
   const rac3 = msqrt(3);
   const rac3s2 = rac3 / 2;
   const mPIS3 = Math.PI / 3;
